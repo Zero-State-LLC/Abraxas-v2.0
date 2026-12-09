@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Superseded & Archived — Moved to Abraxas One ([`Zero-State-LLC/Abraxas` (`one/`)](https://github.com/Zero-State-LLC/Abraxas/tree/main/one))**  
+> Canonical JSON, `InstantiationState`, and `aal-viz-live-console` UI primitives have been unified into [`Zero-State-LLC/Abraxas` (`one/`)](https://github.com/Zero-State-LLC/Abraxas/tree/main/one) (PR #325); legacy `core/` ceremony and unauthenticated `api/` routes are superseded.
+
 # ABRAXAS
 
 ![Abraxas — Governed Symbolic Intelligence](assets/hero-abraxas-readme.svg)
